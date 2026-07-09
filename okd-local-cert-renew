@@ -15,4 +15,4 @@ oc get secret router-certs-default -o yaml > router-certs-default.yaml
 oc delete secret router-certs-default         
 oc delete pod --all
 oc get secret router-certs-default                
-$ oc get po
+$ oc get pods
